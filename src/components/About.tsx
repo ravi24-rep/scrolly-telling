@@ -97,7 +97,7 @@ export default function About() {
 
   return (
     <section ref={containerRef} id="about" className="py-32 bg-[#020617] text-slate-300 relative z-50 overflow-hidden min-h-[150vh]">
-      
+
       {/* --- LAYER 1: Deep Background Parallax --- */}
       <div className="absolute inset-0 z-0 pointer-events-none flex items-center justify-center opacity-[0.03] parallax-el" data-speed="0.2">
         <h1 className="text-[20vw] font-black tracking-tighter text-white whitespace-nowrap" style={{ WebkitTextStroke: '2px white', color: 'transparent' }}>
@@ -120,7 +120,7 @@ export default function About() {
       </div>
 
       <div className="max-w-7xl mx-auto px-6 relative z-30">
-        
+
         {/* Section Header */}
         <div className="text-center mb-24 reveal-card">
           <h2 className="text-5xl md:text-7xl font-black text-transparent bg-clip-text bg-gradient-to-b from-white to-white/40 tracking-tighter drop-shadow-[0_0_30px_rgba(255,255,255,0.1)]">
@@ -131,17 +131,17 @@ export default function About() {
 
         {/* Asymmetrical Bento Grid */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
-          
+
           {/* About Me (Left Column, Normal Speed) */}
           <div className="lg:col-span-7 reveal-card parallax-el" data-speed="0.95">
             <div className="h-full bg-slate-900/40 backdrop-blur-2xl p-10 rounded-[2rem] border border-white/10 shadow-2xl hover:border-indigo-500/30 transition-colors group relative overflow-hidden flex flex-col md:flex-row gap-8 items-center md:items-start">
               <div className="absolute top-0 right-0 w-64 h-64 bg-indigo-500/10 rounded-full blur-[60px] -translate-y-1/2 translate-x-1/2 group-hover:bg-indigo-500/20 transition-colors duration-700" />
-              
+
               <div className="shrink-0 relative z-10">
                 <div className="w-32 h-32 md:w-40 md:h-40 rounded-full overflow-hidden border-4 border-indigo-500/30 shadow-[0_0_30px_rgba(99,102,241,0.2)] group-hover:border-indigo-500/60 transition-colors duration-500">
-                  <img 
-                    src="https://github.com/ravi24-rep.png" 
-                    alt="Ravi" 
+                  <img
+                    src="https://github.com/ravi24-rep.png"
+                    alt="Ravi"
                     className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700"
                     referrerPolicy="no-referrer"
                   />
@@ -155,14 +155,14 @@ export default function About() {
                   </div>
                   <h3 className="text-3xl font-bold text-white">About Me</h3>
                 </div>
-                
+
                 <p className="text-lg md:text-xl leading-relaxed text-slate-300 font-light">
                   I am a dedicated <span className="text-white font-medium">Computer Science Engineering</span> student with a passion for software development. I actively contribute to group projects and motivate team members to achieve common targets. My inquisitive nature drives me to continuously learn and expand my knowledge horizons as a <span className="text-indigo-300 font-mono bg-indigo-500/10 px-2 py-1 rounded-md">"vibe coder"</span>.
                 </p>
 
                 <div className="flex flex-col sm:flex-row gap-4 mt-8">
-                  <a 
-                    href="/resume.pdf" 
+                  <a
+                    href="/Ravikumar Software developer Resume.pdf"
                     download="Ravi_Kumar_Resume.pdf"
                     onClick={() => {
                       // Small delay to allow download to trigger before mail window opens
@@ -190,14 +190,14 @@ export default function About() {
           <div className="lg:col-span-5 reveal-card parallax-el lg:mt-24" data-speed="1.1">
             <div className="h-full bg-slate-900/40 backdrop-blur-2xl p-10 rounded-[2rem] border border-white/10 shadow-2xl hover:border-purple-500/30 transition-colors group relative overflow-hidden">
               <div className="absolute top-0 right-0 w-64 h-64 bg-purple-500/10 rounded-full blur-[60px] -translate-y-1/2 translate-x-1/2 group-hover:bg-purple-500/20 transition-colors duration-700" />
-              
+
               <div className="flex items-center gap-4 mb-8 relative z-10">
                 <div className="w-14 h-14 rounded-2xl bg-purple-500/20 flex items-center justify-center border border-purple-500/30 text-purple-400">
                   <GraduationCap size={28} />
                 </div>
                 <h3 className="text-3xl font-bold text-white">Education</h3>
               </div>
-              
+
               <div className="space-y-8 relative z-10">
                 {education.map((edu, i) => (
                   <div key={i} className="relative pl-6 border-l-2 border-slate-800 group-hover:border-purple-500/30 transition-colors">
@@ -216,14 +216,14 @@ export default function About() {
           <div id="experience" className="lg:col-span-6 reveal-card parallax-el" data-speed="0.9">
             <div className="h-full bg-slate-900/40 backdrop-blur-2xl p-10 rounded-[2rem] border border-white/10 shadow-2xl hover:border-blue-500/30 transition-colors group relative overflow-hidden">
               <div className="absolute top-0 right-0 w-64 h-64 bg-blue-500/10 rounded-full blur-[60px] -translate-y-1/2 translate-x-1/2 group-hover:bg-blue-500/20 transition-colors duration-700" />
-              
+
               <div className="flex items-center gap-4 mb-8 relative z-10">
                 <div className="w-14 h-14 rounded-2xl bg-blue-500/20 flex items-center justify-center border border-blue-500/30 text-blue-400">
                   <Briefcase size={28} />
                 </div>
                 <h3 className="text-3xl font-bold text-white">Experience</h3>
               </div>
-              
+
               <div className="space-y-8 relative z-10">
                 {experience.map((exp, i) => (
                   <div key={i} className="relative pl-6 border-l-2 border-slate-800 group-hover:border-blue-500/30 transition-colors">
@@ -242,24 +242,34 @@ export default function About() {
           <div id="skills" className="lg:col-span-6 reveal-card parallax-el lg:mt-16" data-speed="1.05">
             <div className="h-full bg-slate-900/40 backdrop-blur-2xl p-10 rounded-[2rem] border border-white/10 shadow-2xl hover:border-pink-500/30 transition-colors group relative overflow-hidden">
               <div className="absolute top-0 right-0 w-64 h-64 bg-pink-500/10 rounded-full blur-[60px] -translate-y-1/2 translate-x-1/2 group-hover:bg-pink-500/20 transition-colors duration-700" />
-              
+
               <div className="flex items-center gap-4 mb-8 relative z-10">
                 <div className="w-14 h-14 rounded-2xl bg-pink-500/20 flex items-center justify-center border border-pink-500/30 text-pink-400">
                   <Code2 size={28} />
                 </div>
                 <h3 className="text-3xl font-bold text-white">Technical Skills</h3>
               </div>
-              
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 relative z-10">
-                {Object.entries(skills).map(([category, items], i) => (
-                  <div key={i}>
-                    <h4 className="text-sm font-mono text-pink-400 mb-4 uppercase tracking-wider">{category}</h4>
-                    <div className="flex flex-wrap gap-2">
-                      {items.map((skill, j) => (
-                        <span key={j} className="px-3 py-1.5 bg-white/5 hover:bg-white/10 text-slate-200 rounded-xl text-sm font-medium border border-white/10 hover:border-pink-500/30 transition-all cursor-default shadow-sm">
-                          {skill}
-                        </span>
-                      ))}
+
+              <div className="grid grid-cols-1 gap-6 relative z-10 w-full mb-4">
+                {[
+                  { name: "Frontend (React, Next.js)", level: 90, color: "from-blue-500 to-cyan-400" },
+                  { name: "Backend (Node.js, APIs)", level: 85, color: "from-green-500 to-emerald-400" },
+                  { name: "UI/UX & Animations (GSAP)", level: 95, color: "from-pink-500 to-purple-400" },
+                  { name: "Optimization & SEO", level: 80, color: "from-orange-500 to-yellow-400" },
+                  { name: "AI Core & Tools", level: 85, color: "from-indigo-500 to-blue-500" },
+                ].map((skill, i) => (
+                  <div key={i} className="group/skill relative">
+                    <div className="flex justify-between mb-2">
+                       <span className="text-sm font-medium text-slate-300 font-mono group-hover/skill:text-white transition-colors">{skill.name}</span>
+                       <span className="text-sm font-bold text-slate-400 group-hover/skill:text-pink-400 transition-colors">{skill.level}%</span>
+                    </div>
+                    <div className="h-3 w-full bg-[#020617] rounded-full overflow-hidden border border-white/5 shadow-inner">
+                       <div 
+                         className={`h-full bg-gradient-to-r ${skill.color} rounded-full relative overflow-hidden`}
+                         style={{ width: `${skill.level}%` }}
+                       >
+                         <div className="absolute top-0 bottom-0 left-[-100%] w-full bg-gradient-to-r from-transparent via-white/40 to-transparent animate-[shimmer_2s_infinite]" />
+                       </div>
                     </div>
                   </div>
                 ))}

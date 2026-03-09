@@ -1,6 +1,7 @@
 import { motion, useScroll, useTransform } from "motion/react";
 import { useRef } from "react";
 import { Music } from "lucide-react";
+import { TypeAnimation } from "react-type-animation";
 
 export default function ParallaxHero() {
   const ref = useRef(null);
@@ -102,14 +103,29 @@ export default function ParallaxHero() {
         >
           RAVI DEV
         </motion.h1>
-        <motion.p
+        <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1.2, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
-          className="text-xl md:text-3xl text-indigo-200 font-medium tracking-wide uppercase drop-shadow-[0_0_15px_rgba(167,139,250,0.5)]"
+          className="text-xl md:text-3xl text-indigo-200 font-medium tracking-wide drop-shadow-[0_0_15px_rgba(167,139,250,0.5)] h-12 flex justify-center items-center"
         >
-          Vibe Coder | Freelancer
-        </motion.p>
+          <TypeAnimation
+            sequence={[
+              'Full Stack Developer',
+              2000,
+              'Vibe Coder',
+              2000,
+              'Freelancer',
+              2000,
+              'Building modern web experiences',
+              3000
+            ]}
+            wrapper="span"
+            speed={50}
+            repeat={Infinity}
+            className="inline-block"
+          />
+        </motion.div>
       </motion.div>
 
       {/* Distant Mountains */}
