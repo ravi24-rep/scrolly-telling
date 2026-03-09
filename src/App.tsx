@@ -23,7 +23,6 @@ export default function App() {
       smoothWheel: true,
       wheelMultiplier: 1,
       touchMultiplier: 2,
-      touchMultiplier: 2,
     });
 
     function raf(time: number) {
