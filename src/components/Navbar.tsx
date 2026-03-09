@@ -43,6 +43,9 @@ export default function Navbar() {
         
         {/* Desktop Menu */}
         <div className="hidden md:flex items-center gap-8">
+          <a href="#" className="text-sm font-medium text-slate-300 hover:text-indigo-300 hover:drop-shadow-[0_0_8px_rgba(165,180,252,0.8)] transition-all">
+            Home
+          </a>
           <a href="#about" className="text-sm font-medium text-slate-300 hover:text-indigo-300 hover:drop-shadow-[0_0_8px_rgba(165,180,252,0.8)] transition-all">
             About
           </a>
@@ -83,6 +86,13 @@ export default function Navbar() {
             className="absolute top-full left-0 w-full bg-[#020617]/95 backdrop-blur-xl border-b border-white/10 shadow-2xl md:hidden"
           >
             <div className="flex flex-col px-6 py-8 gap-6">
+              <a 
+                href="#" 
+                onClick={() => setMobileMenuOpen(false)}
+                className="text-lg font-medium text-slate-300 hover:text-indigo-300 hover:drop-shadow-[0_0_8px_rgba(165,180,252,0.8)] transition-all"
+              >
+                Home
+              </a>
               <a 
                 href="#about" 
                 onClick={() => setMobileMenuOpen(false)}
