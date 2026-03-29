@@ -62,13 +62,13 @@ export default function ParallaxHero() {
           style={{ x: music2X, y: music2Y }}
           className="absolute top-[45%] left-[75%]"
         >
-          <Music className="text-purple-400 w-12 h-12 drop-shadow-[0_0_25px_rgba(192,132,252,1)] blur-[1px]" />
+          <Music className="text-red-400 w-12 h-12 drop-shadow-[0_0_25px_rgba(192,132,252,1)] blur-[1px]" />
         </motion.div>
         <motion.div
           style={{ x: music3X, y: music3Y }}
           className="absolute top-[10%] left-[85%]"
         >
-          <Music className="text-pink-400 w-6 h-6 drop-shadow-[0_0_15px_rgba(244,114,182,1)] blur-[1px]" />
+          <Music className="text-blue-400 w-6 h-6 drop-shadow-[0_0_15px_rgba(244,114,182,1)] blur-[1px]" />
         </motion.div>
         <motion.div
           style={{ x: music4X, y: music4Y }}
@@ -80,14 +80,14 @@ export default function ParallaxHero() {
           style={{ x: music5X, y: music5Y }}
           className="absolute top-[35%] left-[40%]"
         >
-          <Music className="text-indigo-300 w-10 h-10 drop-shadow-[0_0_20px_rgba(165,180,252,1)] blur-[1px]" />
+          <Music className="text-orange-300 w-10 h-10 drop-shadow-[0_0_20px_rgba(165,180,252,1)] blur-[1px]" />
         </motion.div>
       </div>
 
       {/* Moon / Planet */}
       <motion.div
         style={{ y: moonY }}
-        className="absolute top-1/4 left-1/2 -translate-x-1/2 z-10 w-64 h-64 rounded-full bg-gradient-to-br from-indigo-300 to-purple-600 shadow-[0_0_100px_rgba(167,139,250,0.5)]"
+        className="absolute top-1/4 left-1/2 -translate-x-1/2 z-10 w-64 h-64 rounded-full bg-gradient-to-br from-orange-300 to-red-600 shadow-[0_0_100px_rgba(167,139,250,0.5)]"
       />
 
       {/* Text */}
@@ -107,7 +107,7 @@ export default function ParallaxHero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1.2, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
-          className="text-xl md:text-3xl text-indigo-200 font-medium tracking-wide drop-shadow-[0_0_15px_rgba(167,139,250,0.5)] h-12 flex justify-center items-center"
+          className="text-xl md:text-3xl text-orange-200 font-medium tracking-wide drop-shadow-[0_0_15px_rgba(167,139,250,0.5)] h-12 flex justify-center items-center"
         >
           <TypeAnimation
             sequence={[
@@ -187,7 +187,7 @@ export default function ParallaxHero() {
           transition={{ repeat: Infinity, duration: 5, ease: "linear" }}
           className="absolute bottom-0 w-[200%] h-full translate-y-12"
         >
-          <svg viewBox="0 0 2400 400" preserveAspectRatio="none" className="w-full h-full fill-indigo-950/90">
+          <svg viewBox="0 0 2400 400" preserveAspectRatio="none" className="w-full h-full fill-orange-950/90">
             <path d="M0,300 C200,450 400,150 600,300 C800,450 1000,150 1200,300 C1400,450 1600,150 1800,300 C2000,450 2200,150 2400,300 L2400,400 L0,400 Z" />
           </svg>
         </motion.div>

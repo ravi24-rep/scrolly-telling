@@ -84,7 +84,7 @@ export default function Contact() {
     >
       {/* Dynamic Background Glow following cursor */}
       <motion.div
-        className="absolute w-[600px] h-[600px] bg-indigo-500/20 rounded-full blur-[120px] pointer-events-none z-0"
+        className="absolute w-[600px] h-[600px] bg-orange-500/20 rounded-full blur-[120px] pointer-events-none z-0"
         animate={{
           x: mousePosition.x - 300,
           y: mousePosition.y - 300,
@@ -93,7 +93,7 @@ export default function Contact() {
       />
 
       {/* Floating Particles Background */}
-      <div className="absolute inset-0 z-0 opacity-30 pointer-events-none bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-indigo-900/20 via-[#020617] to-[#020617]">
+      <div className="absolute inset-0 z-0 opacity-30 pointer-events-none bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-orange-900/20 via-[#020617] to-[#020617]">
         {[...Array(20)].map((_, i) => (
           <motion.div
             key={i}
@@ -124,7 +124,7 @@ export default function Contact() {
             initial={{ opacity: 0, y: 30 }}
             animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 30 }}
             transition={{ duration: 0.8, ease: "easeOut" }}
-            className="text-5xl md:text-7xl font-black text-transparent bg-clip-text bg-gradient-to-r from-white via-indigo-200 to-indigo-500 tracking-tighter drop-shadow-sm mb-4"
+            className="text-5xl md:text-7xl font-black text-transparent bg-clip-text bg-gradient-to-r from-white via-orange-200 to-orange-500 tracking-tighter drop-shadow-sm mb-4"
           >
             LET'S CONNECT
           </motion.h2>
@@ -132,7 +132,7 @@ export default function Contact() {
             initial={{ opacity: 0, scale: 0.9 }}
             animate={isInView ? { opacity: 1, scale: 1 } : { opacity: 0, scale: 0.9 }}
             transition={{ duration: 0.8, delay: 0.2 }}
-            className="text-indigo-400 font-mono text-lg"
+            className="text-orange-400 font-mono text-lg"
           >
             {"<ReadyForOpportunities />"}
           </motion.p>
@@ -148,29 +148,29 @@ export default function Contact() {
             className="flex flex-col gap-12"
           >
             {/* Contact Form */}
-            <form onSubmit={handleSubmit} className="bg-slate-900/60 backdrop-blur-2xl p-8 rounded-3xl shadow-[0_0_50px_rgba(0,0,0,0.5)] border border-slate-800/50 hover:border-indigo-500/30 transition-colors duration-500 relative group overflow-hidden">
+            <form onSubmit={handleSubmit} className="bg-slate-900/60 backdrop-blur-2xl p-8 rounded-3xl shadow-[0_0_50px_rgba(0,0,0,0.5)] border border-slate-800/50 hover:border-orange-500/30 transition-colors duration-500 relative group overflow-hidden">
               {/* Form internal glow line */}
-              <div className="absolute top-0 left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-indigo-500 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
+              <div className="absolute top-0 left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-orange-500 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
 
               <div className="space-y-6 relative z-10">
                 <div className="grid md:grid-cols-2 gap-6">
                   <div className="space-y-2">
                     <label className="text-sm font-mono text-slate-400">Name</label>
-                    <input name="name" required type="text" className="w-full bg-slate-950/50 border border-slate-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500 transition-all" placeholder="John Doe" />
+                    <input name="name" required type="text" className="w-full bg-slate-950/50 border border-slate-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-orange-500 focus:ring-1 focus:ring-orange-500 transition-all" placeholder="John Doe" />
                   </div>
                   <div className="space-y-2">
                     <label className="text-sm font-mono text-slate-400">Email</label>
-                    <input name="email" required type="email" className="w-full bg-slate-950/50 border border-slate-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500 transition-all" placeholder="john@example.com" />
+                    <input name="email" required type="email" className="w-full bg-slate-950/50 border border-slate-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-orange-500 focus:ring-1 focus:ring-orange-500 transition-all" placeholder="john@example.com" />
                   </div>
                 </div>
                 <div className="space-y-2">
                   <label className="text-sm font-mono text-slate-400">Message</label>
-                  <textarea name="message" required rows={4} className="w-full bg-slate-950/50 border border-slate-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500 transition-all resize-none" placeholder="Let's build something amazing together..." />
+                  <textarea name="message" required rows={4} className="w-full bg-slate-950/50 border border-slate-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-orange-500 focus:ring-1 focus:ring-orange-500 transition-all resize-none" placeholder="Let's build something amazing together..." />
                 </div>
 
                 <button
                   disabled={formState !== "idle"}
-                  className="w-full relative overflow-hidden bg-indigo-600 text-white font-bold py-4 px-6 rounded-xl hover:bg-indigo-500 transition-all shadow-[0_0_20px_rgba(79,70,229,0.3)] disabled:opacity-80 disabled:cursor-not-allowed group/btn"
+                  className="w-full relative overflow-hidden bg-orange-600 text-white font-bold py-4 px-6 rounded-xl hover:bg-orange-500 transition-all shadow-[0_0_20px_rgba(79,70,229,0.3)] disabled:opacity-80 disabled:cursor-not-allowed group/btn"
                 >
                   <div className="absolute inset-0 flex items-center justify-center transition-transform duration-500" style={{ transform: formState === "idle" ? "translateY(0)" : "translateY(-100%)" }}>
                     <span className="flex items-center gap-2 group-hover/btn:scale-105 transition-transform">
@@ -196,8 +196,8 @@ export default function Contact() {
             {/* Quick Links & Socials */}
             <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-8 px-4">
               <div className="space-y-4">
-                <a href="mailto:ravidynamo1924@gmail.com" className="flex items-center gap-3 text-slate-400 hover:text-indigo-400 transition-colors group">
-                  <div className="p-2 rounded-lg bg-white/5 border border-white/5 group-hover:border-indigo-500/50 group-hover:bg-indigo-500/10 transition-colors">
+                <a href="mailto:ravidynamo1924@gmail.com" className="flex items-center gap-3 text-slate-400 hover:text-orange-400 transition-colors group">
+                  <div className="p-2 rounded-lg bg-white/5 border border-white/5 group-hover:border-orange-500/50 group-hover:bg-orange-500/10 transition-colors">
                     <Mail size={18} />
                   </div>
                   <span className="font-medium">ravidynamo1924@gmail.com</span>
@@ -216,7 +216,7 @@ export default function Contact() {
                   { icon: Linkedin, href: "https://www.linkedin.com/in/ravi-kumar-82aa8724a/" },
                   { icon: Instagram, href: "https://www.instagram.com/songs_lover_r.k/" }
                 ].map((social, idx) => (
-                  <a key={idx} href={social.href} target="_blank" rel="noopener noreferrer" className="w-12 h-12 rounded-2xl bg-slate-900/80 border border-slate-800 flex items-center justify-center text-slate-400 hover:text-white hover:bg-indigo-600 hover:border-indigo-500 transition-all duration-300 transform hover:-translate-y-2 hover:shadow-[0_10px_20px_rgba(79,70,229,0.3)]">
+                  <a key={idx} href={social.href} target="_blank" rel="noopener noreferrer" className="w-12 h-12 rounded-2xl bg-slate-900/80 border border-slate-800 flex items-center justify-center text-slate-400 hover:text-white hover:bg-orange-600 hover:border-orange-500 transition-all duration-300 transform hover:-translate-y-2 hover:shadow-[0_10px_20px_rgba(79,70,229,0.3)]">
                     <social.icon size={20} />
                   </a>
                 ))}
@@ -232,7 +232,7 @@ export default function Contact() {
             className="relative h-[500px] flex items-center justify-center perspective-1000"
           >
             {/* Holographic Base Glow */}
-            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-64 h-64 bg-indigo-500/30 rounded-full blur-[80px]" />
+            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-64 h-64 bg-orange-500/30 rounded-full blur-[80px]" />
 
             {/* Central Lottie Animation */}
             <motion.div
@@ -265,17 +265,17 @@ export default function Contact() {
                 rotateY: xOffset * 2
               }}
               transition={{ y: { duration: 4, repeat: Infinity, ease: "easeInOut" }, x: { type: "spring" }, rotateY: { type: "spring" } }}
-              className="absolute top-[10%] left-[5%] z-30 bg-[#0d1117]/80 backdrop-blur-xl border border-indigo-500/30 p-4 rounded-2xl shadow-[0_0_30px_rgba(99,102,241,0.2)]"
+              className="absolute top-[10%] left-[5%] z-30 bg-[#0d1117]/80 backdrop-blur-xl border border-orange-500/30 p-4 rounded-2xl shadow-[0_0_30px_rgba(99,102,241,0.2)]"
             >
-              <div className="flex items-center gap-3 text-indigo-300 font-mono text-xs">
-                <Layout size={16} className="text-indigo-400" />
+              <div className="flex items-center gap-3 text-orange-300 font-mono text-xs">
+                <Layout size={16} className="text-orange-400" />
                 <span>UI_Layout.tsx</span>
               </div>
               <div className="mt-3 space-y-2 w-32">
                 <div className="h-2 bg-slate-700/50 rounded-full w-full" />
                 <div className="h-2 bg-slate-700/50 rounded-full w-4/5" />
-                <div className="h-12 bg-indigo-500/20 border border-indigo-500/30 rounded-lg mt-2 flex items-center justify-center">
-                  <div className="w-8 h-8 rounded-full bg-indigo-500/40" />
+                <div className="h-12 bg-orange-500/20 border border-orange-500/30 rounded-lg mt-2 flex items-center justify-center">
+                  <div className="w-8 h-8 rounded-full bg-orange-500/40" />
                 </div>
               </div>
             </motion.div>
@@ -289,9 +289,9 @@ export default function Contact() {
                 rotateX: -yOffset * 1.5
               }}
               transition={{ y: { duration: 5, repeat: Infinity, ease: "easeInOut", delay: 1 }, x: { type: "spring" }, rotateX: { type: "spring" } }}
-              className="absolute bottom-[20%] left-[-5%] z-30 bg-white/5 backdrop-blur-xl border border-pink-500/20 p-3 rounded-2xl shadow-xl"
+              className="absolute bottom-[20%] left-[-5%] z-30 bg-white/5 backdrop-blur-xl border border-blue-500/20 p-3 rounded-2xl shadow-xl"
             >
-              <div className="w-24 h-24 rounded-xl bg-gradient-to-br from-pink-500/20 to-purple-500/20 flex flex-col items-center justify-center text-pink-300 border border-pink-500/10">
+              <div className="w-24 h-24 rounded-xl bg-gradient-to-br from-blue-500/20 to-red-500/20 flex flex-col items-center justify-center text-blue-300 border border-blue-500/10">
                 <ImageIcon size={24} className="mb-2" />
                 <span className="text-[10px] font-mono">assets/media</span>
               </div>

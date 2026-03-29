@@ -1,7 +1,7 @@
 {
-  "name": "react-example",
+  "name": "scrolly-telling",
   "private": true,
-  "homepage": "https://ravi24-rep.github.io/Developer-portfolio",
+  "homepage": "https://ravi24-rep.github.io/scrolly-telling",
   "version": "0.0.0",
   "type": "module",
   "scripts": {
@@ -31,6 +31,7 @@
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-type-animation": "^3.2.0",
+    "sharp": "^0.34.5",
     "vite": "^6.2.0"
   },
   "devDependencies": {

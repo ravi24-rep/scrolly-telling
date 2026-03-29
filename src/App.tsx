@@ -3,23 +3,26 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import ParallaxHero from "./components/ParallaxHero";
+import { useRef, useEffect } from "react";
+import ScrollyCanvas from "./components/ScrollyCanvas";
+import Overlay from "./components/Overlay";
 import About from "./components/About";
 import Projects from "./components/Projects";
 import Contact from "./components/Contact";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import CustomCursor from "./components/CustomCursor";
-import { useEffect } from "react";
 import Lenis from "lenis";
 
 export default function App() {
+  const scrollContainerRef = useRef<HTMLDivElement>(null);
+
   useEffect(() => {
     const lenis = new Lenis({
       duration: 1.2,
       easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-      orientation: 'vertical',
-      gestureOrientation: 'vertical',
+      orientation: "vertical",
+      gestureOrientation: "vertical",
       smoothWheel: true,
       wheelMultiplier: 1,
       touchMultiplier: 2,
@@ -35,11 +38,16 @@ export default function App() {
   }, []);
 
   return (
-    <div className="bg-[#020617] min-h-screen text-slate-50 font-sans selection:bg-indigo-500/30">
+    <div className="bg-[#020617] min-h-screen text-slate-50 font-sans selection:bg-orange-500/30">
       <CustomCursor />
       <Navbar />
       <main>
-        <ParallaxHero />
+        {/* Scrollytelling Hero Zone */}
+        <div ref={scrollContainerRef} className="scrolly-container">
+          <ScrollyCanvas containerRef={scrollContainerRef} />
+          <Overlay containerRef={scrollContainerRef} />
+        </div>
+
         <About />
         <Projects />
         <Contact />

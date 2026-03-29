@@ -67,7 +67,7 @@ export default function CustomCursor() {
     <>
       {/* Main dot */}
       <motion.div
-        className="fixed top-0 left-0 w-2 h-2 bg-indigo-400 rounded-full pointer-events-none z-[9999]"
+        className="fixed top-0 left-0 w-2 h-2 bg-orange-400 rounded-full pointer-events-none z-[9999]"
         style={{
           x: cursorX,
           y: cursorY,
@@ -80,7 +80,7 @@ export default function CustomCursor() {
       />
       {/* Trailing glowing orb */}
       <motion.div
-        className="fixed top-0 left-0 w-10 h-10 border border-indigo-500/50 bg-indigo-500/10 rounded-full pointer-events-none z-[9998] backdrop-blur-[2px]"
+        className="fixed top-0 left-0 w-10 h-10 border border-orange-500/50 bg-orange-500/10 rounded-full pointer-events-none z-[9998] backdrop-blur-[2px]"
         style={{
           x: cursorXSpring,
           y: cursorYSpring,
